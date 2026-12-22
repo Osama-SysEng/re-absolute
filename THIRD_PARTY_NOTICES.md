@@ -16,4 +16,4 @@ This repository contains skill/documentation derived from, or referencing, the f
 
 ## This repository’s skill text
 
-The original skill/README/agent-adapter text in this repository is provided for the repository owner’s use. A formal license will be added when the owner chooses one. Until then, treat it as personal/internal use only.
+The original skill/README/agent-adapter text is published in this public repository. A formal license will be added when the owner chooses one. Public visibility does not by itself grant a reuse license; until then, no relicensing/redistribution rights are implied beyond GitHub's terms.
