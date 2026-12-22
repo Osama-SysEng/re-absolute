@@ -1,0 +1,27 @@
+---
+description: "RE Absolute — evidence-first understand/build/verify workflow for REA + Craft Anything; use for artifact/website/app/game analysis, rebuild ledgers, checks, and refinement."
+globs: "**/*"
+alwaysApply: false
+---
+
+# RE Absolute — Cursor rule
+
+Read `../../SKILL.md` and `../../re-absolute.md` before acting. This rule is a pointer; the universal contract is authoritative.
+
+## Non-negotiables
+
+- Ownership/authorization before analysis/runtime/build; Clean default, Deep explicit/authorized/private copy only.
+- No DRM/anti-cheat/login/protection bypass; no proprietary asset/name copying.
+- Evidence-first: `observed`/`inferred`/`unknown`; no silent pass; unavailable tool ≠ build failure; skipped ≠ pass; visual similarity ≠ mechanics/claims.
+- One writer for `app/` during a build; secrets in env/secret store; AgentEnv disposable; no real seed publishing.
+- No destructive/install/deploy/publish without explicit approval.
+
+## Workflow
+
+Scope/license → study/evidence → ledger/verification → build → check → refine → report/handoff. Use CRAFT build/check and REA evidence/oracle as appropriate. Keep Deep-only data out of Clean.
+
+## Output
+
+Include scope/license/mode, target/version/hash, tools/versions, evidence, ledger/status, checks, unknowns, changes/artifacts, rerun/spend, and an honest level. Do not claim “done/complete/verified” without checks/claims/limits.
+
+If a tool/provider is absent, report the gap and continue supported work; do not invent a result.
