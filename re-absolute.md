@@ -215,6 +215,6 @@ After:
 
 ## 11. References
 
-- REA: `rea-references/SKILL.md` + `references/*.md` + docs (targets/CLI/evidence/MCP/recovery/coverage/obligations/differential/AgentEnv/runtime).
+- REA: the upstream REA skill (`references/rea/SKILL.md` in this repo) + its `references/*.md` and docs (targets/CLI/evidence/MCP/recovery/coverage/obligations/differential/AgentEnv/runtime).
 - Craft Anything: `storytold/craft-anything` — `docs/tools.md`, `docs/tool-status.md`, `docs/file-formats.md`, `docs/cli.md`, `crates/ai/src/rebuild/*`, `crates/analysis/src/js_ledger.rs`.
 - The merged skill is self-contained; source concepts are REA and Craft Anything. `SKILL.md`/`AGENTS.md` are agent interfaces, and `agents/` contains adapters/prompts.
