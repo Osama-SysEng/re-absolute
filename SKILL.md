@@ -6,7 +6,7 @@ metadata:
   updated: "2026-12-22"
 ---
 
-# RE المطلقة — SKILL.md
+# RE Absolute — SKILL.md
 
 Read [`re-absolute.md`](./re-absolute.md) for the full reference. This file is the operating contract for an agent.
 

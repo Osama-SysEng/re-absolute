@@ -8,6 +8,12 @@ RE Absolute is one integrated skill for AI agents that combines **REA** (evidenc
 
 > The honest answer is the product: what passed, what was inferred, what is unknown, what failed, and what was unavailable — never “done” without evidence.
 
+## Public repository
+
+- GitHub: https://github.com/Osama-SysEng/re-absolute (public)
+- Raw skill: https://raw.githubusercontent.com/Osama-SysEng/re-absolute/main/re-absolute.md
+- Repository: the integrated skill, agent adapters, and REA/Craft Anything references. It does not install or run a build engine by itself; it tells the agent what to study, build, check, and report.
+
 > Scope note: RE Absolute is designed to be comprehensive across platforms, formats, languages, stacks, static/runtime analysis, Clean/Deep study, and understanding/building/verification. It does **not** bypass safety, legal, or access-control limits. Those are preconditions for legitimate work, not caps on the skill’s capability.
 
 ---

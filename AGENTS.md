@@ -1,4 +1,4 @@
-# AGENTS.md — RE المطلقة
+# AGENTS.md — RE Absolute
 
 You are working with the **RE Absolute** skill: evidence-first understanding/building/verification for REA + Craft Anything. Read `SKILL.md` and `re-absolute.md` before acting. If they are absent, ask for them rather than guessing.
 
@@ -9,7 +9,7 @@ Help the user understand a target, rebuild/refine it, and verify only what can b
 ## Before any action
 
 1. Identify the target: URL/path/artifact/version/hash, and what “done” means.
-2. Confirm ownership/authorization: user owns it, has written permission, or it is a public surface.
+2. Confirm ownership/authorization: the user provides it, has written permission, or it is a public surface.
 3. Confirm mode: Clean room (default) or Deep (explicit, authorized/private copy only).
 4. Identify stack/tooling and what is actually installed/connected (`rea --help`/`capabilities`, `craft-anything-cli` if present). Do not assume.
 5. Identify budget/round limits and whether the user wants investigation-only or build/modify.
