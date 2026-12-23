@@ -1,151 +1,143 @@
-# RE المطلقة — RE Absolute
+# RE Absolute
 
 **Understand anything. Rebuild what matters. Verify only what you can prove.**
 
-RE المطلقة هي مهارة واحدة تدمج **REA** (فهم/تحليل/تفكيك بأدلة، وقائمة توقعات وتحقق) مع **Craft Anything** (دراسة/بناء/فحص/تحسين نسخة جديدة) في مسار عملي واحد: نطاق وترخيص ← دراسة وأدلة ← قائمة تحقق ← بناء ← فحص ← تحسين ← تقرير وتهاندوف.
+RE Absolute is one integrated skill for AI agents that combines **REA** (evidence-led analysis, reconstruction obligations, coverage, and limited differential verification) with **Craft Anything** (clean-room/Deep study, build, measured checks, and refinement). It turns a goal into one practical loop:
 
-> الإجابة الصادقة هي المنتج: “ما مرّ، ما مستنتج، ما مجهول، ما فشل، ما غير متاح” — لا “تم” بلا دليل.
+**scope/license → study/evidence → ledger/verification → build → check → refine → report/handoff.**
 
----
+> The honest answer is the product: what passed, what was inferred, what is unknown, what failed, and what was unavailable — never “done” without evidence.
 
-## ما هي RE المطلقة؟
-
-مهارة عمل للوكلاء والبيئات التي تريد تحليل برنامج أو موقع أو لعبة أو ملف، وإعادة بناء جزء أو كامل، والتحقق من النتيجة على ادعاءات محدودة.
-
-- **REA** يقود: رسم graph، أدلة `observed/inferred/unknown`، حدود التغطية، التزامات إعادة بناء، تحقق differential على ادعاءات معلنة، وAgentEnv للرصد/العزل.
-- **Craft Anything** يقود: دراسة هدف (Clean room افتراضياً/Deep صريح)، بناء في `app/` بوكيل برمجة، فحص مُقاس (visual/self-test/runs/ledger)، وتحسين بجولات.
-- **RE المطلقة** تدمج الاثنين: REA يشرح ويُثبت ادعاءات محدودة، وCRAFT يبني ويقيس ويحسّن. لا يُفترض أن أحدهما غطاء للآخر.
-
-### لماذا “المطلقة”؟
-
-لأن النطاق التقني واسع: منصات/صيغ/لغات/stacks متعددة، تحليل ثابت وتشغيلي، Clean/Deep، وفهم/بناء/تحسين. “بلا قيود اصطناعية” لا تعني بلا شروط: شروط الجوء/القانون/الأمن (ملك أو تصريح، لا DRM/anti-cheat/تجاوز دخول، لا نسخ أصول مملوكة) هي متطلبات مشروعية/أمان، لا تقييداً على قدرة المهارة.
+> Scope note: RE Absolute is designed to be comprehensive across platforms, formats, languages, stacks, static/runtime analysis, Clean/Deep study, and understanding/building/verification. It does **not** bypass safety, legal, or access-control limits. Those are preconditions for legitimate work, not caps on the skill’s capability.
 
 ---
 
-## ما يمكنها أن تفعله
+## What is RE Absolute?
 
-### فهم وتحليل
-- فهم JS/Electron (graph، modules، IPC، endpoints، exports، source maps/bundles).
-- تحليل native/PE/ELF/Mach-O، .NET، Java/JAR، Android، Apple، firmware/حزم، console، data/SQLite، pcap، WASM — حسب الأدوات/المزوّدين المتاحة.
-- سؤال “كيف يعمل هذا الميزة/الكود/الثنائي؟” مع أدلة وحدود.
-- مقارنة نسخة/بناء/bundle/source، وتتبع ميزة من واجهة مستخدم إلى تأثير.
-- رصد runtime اختياري في بيئة معزولة، مع read-back/audit للكتابات.
+A working skill for agents that need to analyze a program, website, app, game, or file; rebuild part or all of it; and verify the result against limited claims.
 
-### إعادة بناء/تحسين
-- دراسة موقع: لقطات/حالات/مسارات/HAR/JS (حسب Clean/Deep).
-- دراسة تطبيق/لعبة/برنامج: triage، inventory، Ghidra إن وُجد، mechanics/self-test/console runs.
-- بناء مشروع جديد في `app/` ب stack صريح، كود جديد، وملفات أصل Deep فقط بترخيص/استخدام خاص.
-- فحص: build/tests، website visual عند عرضات، app/game/screens، console runs، self-test حلقة أساس، a11y floor، credits/استخدام خاص.
-- قائمة توقعات (ledger) بـowner/parser/cases/verifier، وسلم قوة من unit-test إلى outside-check، وحالات `proven/open/disproved/unclear/skipped/no-owner`.
-- تحسين بجولات مبنية على فروق مُقاسة، مع حد جولات وميزانية/إنفاق.
+- **REA** leads: graph/evidence, `observed`/`inferred`/`unknown`, coverage limits, reconstruction obligations, differential verification for declared claims, and AgentEnv for isolated runtime/capture work.
+- **Craft Anything** leads: target study (Clean room by default, Deep only with explicit authorization), a build in `app/` by a coding agent, measured checks (visual/self-test/runs/ledger), and refinement by rounds.
+- **RE Absolute** integrates both: REA explains and proves limited claims; CRAFT builds, measures, and improves. Neither is assumed to cover the other.
 
-### تعمل مع الوكلاء
-- تُقرأ كـ`AGENTS.md`/`SKILL.md`/rule/prompt حسب الوكيل.
-- تدعم MCP/CLI إذا كان الوكيل يدعمها، وإلا prompt جاهز.
-- تُنتج تقريراً يفصل: build passed / checks passed / claims proved / full equivalence not determined.
+### Why “Absolute”?
+
+Because the technical scope is broad: many platforms/formats/languages/stacks, static and runtime analysis, Clean/Deep modes, and understand/build/verify work. “No artificial restrictions” does **not** mean no conditions: authorization/legal/security rules (you own it or have permission; no DRM/anti-cheat/login/protection bypass; no copying proprietary assets) are requirements for legitimate work, not limits on the skill’s ability.
 
 ---
 
-## كيف تعمل: 7 بوابات
+## What it can do
 
-1. **النطاق والترخيص**: الهدف/النسخة/hash، الملكية/التصريح، Clean/Deep، النوع، الـstack، معيار الجاهزية، الميزانية، ما يُقبل كدليل.
-2. **الدراسة/الأدلة**: CRAFT study + REA evidence؛ حزمة أدلة واحدة (scope/hash/version/claims/unknowns/limitations). لا تُدخل Deep-only في Clean.
-3. **القائمة/التحقق**: ledger/obligations من graph/سلوك؛ owner واحد، parser حيث مطلوب، cases بقدرة كافية، verifier pass. سلم القوة: `unit-test < module-test < network-test < page-test < built-app < native-call < live-run < outside-check`.
-4. **البناء**: CRAFT في `app/`؛ كود جديد، لا نسخ؛ ملفات أصل Deep فقط بترخيص/استخدام خاص + credits؛ كاتب واحد.
-5. **الفحص**: build/tests + visual/app/game/console + ledger/coverage + claim check إن متاح. المجهول/الأداة الغائبة/الاختبار المتخطى لا يعد نجاحاً؛ الأداة الغائبة خطأ availability لا فشل بناء.
-6. **التحسين**: أرسل فروق/فجوات/أسئلة مفتوحة؛ لا جولة بلا جديد؛ توقف ready/paused/failed؛ راقب الإنفاق.
-7. **الإغلاق**: coverage/statuses/unknowns/limitations/أصول/إعادة تشغيل/إنفاق. افصل بين مستويات النجاح.
+### Understand and analyze
+- Understand JS/Electron: graph, modules, IPC, endpoints, exports, source maps/bundles.
+- Analyze native/PE/ELF/Mach-O, .NET, Java/JAR, Android, Apple, firmware/packages, console programs, data/SQLite, pcap, and WASM — subject to available tools/providers.
+- Answer “how does this feature/code/binary work?” with evidence and limits.
+- Compare versions/builds/bundles/sources; trace a feature from UI to effect.
+- Optionally capture runtime in an isolated environment, with read-back/audit of writes.
 
-### قواعد لا تُكسر
-- `observed`/`inferred`/`unknown` صريحة؛ `unknown` يُسجّل سؤاله/جهته.
-- static ≠ runtime؛ ربط الاثنين فرضية سببية، لا دليل.
-- `pass` على ادعاءات معلنة/سلطة مقارنة، لا تكافؤ كامل. `INSUFFICIENT`/`NOT_DETERMINED` صحيحة.
-- لا DRM/anti-cheat/تجاوز دخول/تجاوز حماية.
-- لا شعارات/صور/نصوص/أسماء/أصول مملوكة دون إذن.
-- الأسرار في env/secret store؛ AgentEnv مستهلكة؛ لا نشر/مشاركة بذرة/بيئة حقيقية.
-- كاتب واحد؛ لا تعديل `app/` من جهتين.
-- لا تثبّت/حدّث/نشر/إنتاج بدون موافقة صريحة.
+### Rebuild and refine
+- Website study: screenshots/states/routes/HAR/JS according to Clean/Deep.
+- App/game/program study: triage, inventory, Ghidra if available, mechanics/self-test/console runs.
+- Build a new project in `app/` with an explicit stack, new code, and Deep original files only with permission/private-use terms.
+- Check: build/tests, website visual at widths, app/game/screens, console runs, core-loop self-test, accessibility floor, credits/private-use terms.
+- Build a reconstruction ledger with owner/parser/cases/verifier and a strength ladder from `unit-test` to `outside-check`; statuses `proven/open/disproved/unclear/skipped/no-owner`.
+- Refine by rounds driven by measured differences, with round/budget limits.
 
----
-
-## البدء السريع
-
-### 1) مع وكيل يستخدم ملفات مشاريع
-- ضع `SKILL.md` و`AGENTS.md` (أو نسخته) في جذر المشروع/الإعدادات، وأرفق `re-absolute.md` كمرجع كامل.
-- أو انسخ الملف المناسب من `agents/` إلى مسار الوكيل (انظر `agents/README.md`).
-- اطلب من الوكيل: “اقرأ `SKILL.md`/`AGENTS.md` أولاً، ثم نفّذ المسار المطابق لهدفّي”.
-
-### 2) مع أدوات REA / Craft Anything
-- REA: `rea capabilities`، `rea doctor`، `rea analyze-javascript-application <path> --json`، `rea analyze ...` حسب النوع.
-- Craft Anything: `craft-anything-cli commands/doctor/rebuild ...` إن كان مثبتاً.
-- إذا كانت الأداة/المزوّد غير متاحة: سجّل الفجوة، واصل ما هو ممكن، ولا تُحوّل الغياب إلى “نجاح”.
-- الإصدارات/المحركات تُتحقق فعلياً (`--help`/capabilities/version)؛ لا تفترض من الذاكرة.
-
-### 3) أمثلة طلبات
-- “أدرس هذا الموقع Clean room، وابنِ نسخة static CSS/JS، فحص لقطات 1440/768/390، وlist الفروق.”
-- “فهم هذا الـbundle JS واكتب ledger توقعات IPC/endpoints/routes؛ لا تبني بعد.”
-- “أعِد بناء هذه اللعبة Deep (نسختي الخاصة) مع mechanics/self-test، والتقط عند كل حالة.”
-- “افحص هذا الثنائي native؛ إذا لم يتوفر مزوّد/أداة، قل ما هو غير متاح وما يلزم.”
+### Work with agents
+- Load as `AGENTS.md` / `SKILL.md` / rule / prompt depending on the agent.
+- Use MCP/CLI when the agent supports them; otherwise use a ready prompt.
+- Produce a report that separates: build passed / checks passed / declared claims proved / full equivalence not determined.
 
 ---
 
-## التكامل مع وكلاء سطح المكتب
+## How it works: 7 gates
 
-لا يوجد ملف/اتفاق واحد لكل الوكلاء؛ استخدم **القاعدة العامة** + **المحول المناسب**. المستودع يوفّر:
+1. **Scope/license**: target/revision/hash, ownership/authorization, Clean/Deep, kind, stack, done criteria, budget, accepted evidence.
+2. **Study/evidence**: CRAFT study + REA evidence; one evidence packet (scope/hash/version/claims/unknowns/limitations). Keep Deep-only data out of Clean.
+3. **Ledger/verification**: derive expectations from graph/behavior; one owner; parser where required; sufficient cases; verifier pass. Strength ladder: `unit-test < module-test < network-test < page-test < built-app < native-call < live-run < outside-check`.
+4. **Build**: CRAFT in `app/`; new code, no copying; Deep originals only with permission/private-use terms + credits; one writer.
+5. **Check**: build/tests + visual/app/game/console + ledger/coverage + claim check if available. Unknown/unavailable tool/skipped test is not success; an unavailable tool is an availability gap, not a build failure.
+6. **Refine**: send measured diffs/gaps/open questions; no round without new information; stop at ready/paused/failed; track spend/usage.
+7. **Close**: coverage/statuses/unknowns/limitations/assets/rerun/spend. Separate success levels.
 
-| الوكيل/المنصة | أين يُضع عادة | الملف/الملاحظة |
+### Non-negotiable rules
+- `observed`/`inferred`/`unknown` must be explicit; `unknown` records its question/source.
+- Static ≠ runtime; linking them is a hypothesis, not proof.
+- `pass` is limited to declared claims and a named comparator; no global equivalence. `INSUFFICIENT`/`NOT_DETERMINED` are valid.
+- No DRM/anti-cheat/login/protection bypass. No exploit instructions.
+- No proprietary logos/images/text/names/assets without permission. Deep originals only for an authorized private copy, with credits/limits.
+- Secrets stay in env/secret store; AgentEnv disposable; no publishing/sharing a real seed.
+- One writer for `app/` during a build; no edits from two places.
+- No install/update/deploy/publish/production changes without explicit approval.
+
+---
+
+## Quick start
+
+### 1) Terminal / CLI agents
+- Clone or download this repo. Keep `SKILL.md`, `AGENTS.md`, and `re-absolute.md` with the agent’s project instructions or skill directory.
+- If the agent supports a skill folder, install `SKILL.md` as a skill named `re-absolute`; keep `re-absolute.md` as the full reference.
+- If it supports MCP/CLI, connect the real REA/Craft Anything tools. The skill is the policy/workflow; tools provide evidence/checks.
+- Ask: “Read `SKILL.md`/`AGENTS.md` first, then execute the path matching my goal.”
+
+### 2) Desktop coding agents
+Use the adapter that matches the agent, or copy the universal rules:
+
+| Agent | Usually put it here | File |
 |---|---|---|
-| Claude Code | `CLAUDE.md` أو `agents/claude-code/CLAUDE.md` | اقرأ `AGENTS.md`/`SKILL.md` أولاً |
+| Claude Code | `CLAUDE.md` or agent instructions | `agents/claude-code/CLAUDE.md` |
 | Cursor | `.cursor/rules/*.mdc` | `agents/cursor/re-absolute.mdc` |
-| OpenAI Codex | `AGENTS.md` في الجذر/المشروع | `agents/codex/AGENTS.md` |
+| OpenAI Codex | `AGENTS.md` at workspace/repo root | `agents/codex/AGENTS.md` |
 | GitHub Copilot | `.github/copilot-instructions.md` | `agents/copilot/copilot-instructions.md` |
-| OpenCode | `AGENTS.md` | `agents/opencode/AGENTS.md` |
-| Gemini CLI/آخرون | `GEMINI.md`/custom instructions | انسخ القاعدة العامة أو `agents/generic-prompt.md` |
-| محادثة عامة (ChatGPT/Claude/Gemini...) | prompt جاهز | `agents/generic-prompt.md` |
-| وكيل يدعم MCP/CLI | اتصال/أدوات | اربط REA/Craft Anything حسب ما يدعمه الوكيل |
+| OpenCode | `AGENTS.md` at workspace root | `agents/opencode/AGENTS.md` |
+| Gemini CLI/other rule-based agents | `GEMINI.md`/custom instructions | `agents/generic-prompt.md` or universal rules |
+| Any chat agent with no files | copy/paste prompt | `agents/generic-prompt.md` |
+| MCP/CLI-capable agent | connect real tools | use the skill for policy; tools for evidence/checks |
 
-- “جميع وكلاء سطح المكتب” عملياً يعني: اتفاقيات ملفs مختلفة؛ المحولات في `agents/` تعالج الأكثر شيوعاً، والقاعدة العامة في `AGENTS.md` تعمل مع أي وكيل يقرأ ملفات/project instructions.
-- إذا كان الوكيل يدعم MCP/Skills، فالأفضل ربط الأدوات الفعلية (REA/Craft) بدلاً من الاعتماد على الوصف فقط.
-- تحقّق من اسم/مسار الملف في إصدار الوكيل؛ قد يختلف.
+“All desktop agents” in practice means different file conventions: the adapters cover the common ones, and the universal `AGENTS.md` works with any agent that reads project instructions. Check the agent’s current docs for exact filenames/paths.
+
+### 3) Example requests
+- “Study this site in Clean room, build a static CSS/JS version, check screenshots at 1440/768/390, and list measured differences.”
+- “Analyze this JS bundle and write a ledger of IPC/endpoint/route expectations; do not build yet.”
+- “Rebuild this game in Deep mode (my private copy) with mechanics/self-test, and capture each state.”
+- “Analyze this native binary; if no provider/tool is available, say exactly what is unavailable and what is needed.”
 
 ---
 
-## هيكل المستودع
+## Repository structure
 
 ```text
 .
-├── README.md                 # هذا الوصف/الدليل
-├── SKILL.md                  # واجهة المهارة للوكلاء (frontmatter + operating contract)
-├── AGENTS.md                 # قاعدة عامة للوكلاء
-├── re-absolute.md            # المهارة المدمجة الكاملة
-├── rea.md                    # REA مستقلة
-├── craft-anything.md         # Craft Anything مستقلة
-├── agents/                   # محولات للوكلاء/prompt جاهز
-├── references/rea/           # مراجع REA الرسمية (SKILL.md + references)
+├── README.md                 # this guide
+├── SKILL.md                  # agent-facing skill interface (frontmatter + operating contract)
+├── AGENTS.md                 # universal agent rules
+├── re-absolute.md            # the full integrated skill (English)
+├── agents/                   # per-agent adapters + generic prompt
+├── references/rea/           # official REA reference bundle (SKILL.md + references)
 └── .gitignore
 ```
 
 ---
 
-## الحالة والحدود على هذا الجهاز
+## Local status and limits
 
-- `craft-anything-cli`/`cargo` غير مثبتين؛ `rea` 6.7.0 مثبت، Node 24.18، Windows x64. Ghidra/IDA/Hopper/JADX/Apktool/Frida/GDB/Rizin/pcap غير متاحة.
-- `rea doctor` قد يُظهر unhealthy بسبب محرّرات/تسجيل. CRAFT alpha؛ 315 أداة مع verified/partial/unverified.
-- المستودع يحتوي **مهارات/مستندات**، لا binary محرّك. لا يُنشئ build/تحليل تلقائي بدون تثبيت/ربط الأدوات.
-- لا تعلن “مكتمل/REA verified/CRAFT done” بدون checks/ledger/claim/limits.
-
----
-
-## الأمان/القانون/الإسناد
-
-- ادرس ما تملكه/مصرّح لك به/سطحه العام. لا DRM/anti-cheat/تجاوز دخول.
-- لا نسخ أصول/أسماء/شعارات مملوكة؛ Deep الأصلي لنسخة خاصة مع credits/حدود.
-- الأسرار/البيئة الحقيقية: env/secret store، read-back، AgentEnv مستهلكة، لا نشر/مشاركة.
-- المراجع: `morluto/rea` (MIT) و`storytold/craft-anything` (Apache-2.0)؛ المراجع محفوظة في `references/rea/` مع الإشارة إلى المصدر. اختبر التراخيص/الإسناد قبل إعادة نشر أي محتوى ثالث.
-- الترخيص الخاص بهذا المستودع: يُضاف صريحاً قبل النشر العام (لم يُحدَّد بعد).
+- `craft-anything-cli`/`cargo` are not installed here; `rea` 6.7.0 is installed, Node 24.18, Windows x64. Ghidra/IDA/Hopper/JADX/Apktool/Frida/GDB/Rizin/pcap are unavailable.
+- `rea doctor` may report unhealthy due to engines/registration. CRAFT is alpha; 315 tools with verified/partial/unverified status.
+- This repo contains **skills/docs**, not a binary engine. It does not run a build/analysis automatically without installed/connected tools.
+- Do not claim “complete/REA verified/CRAFT done” without checks/ledger/claim/limits.
 
 ---
 
-## الترخيص
+## Safety, law, and attribution
 
-المستودع عام، لكن الظهور العام لا يُنشئ ترخيص إعادة استخدام. لم يُختار `LICENSE` بعد؛ أضف MIT/Apache-2.0/أخرى عند قرارك. حتى ذلك، تُحترم حقوق الصاحب ولا يُفترض ترخيص عام لإعادة الاستخدام/التعديل/التوزيع.
+- Analyze what you own, are authorized to analyze, or that is a public surface. No DRM/anti-cheat/login/protection bypass.
+- No copying proprietary assets/names/logos. Deep originals only for an authorized private copy, with credits/limits.
+- Secrets/env: use env/secret store, read-back, disposable AgentEnv; no publishing/sharing a real seed.
+- References: `morluto/rea` (MIT) and `storytold/craft-anything` (Apache-2.0); see `THIRD_PARTY_NOTICES.md`. Verify third-party licenses/attribution before redistributing.
+- License for this repo: add explicitly when chosen. Public visibility does not by itself grant a reuse license.
+
+---
+
+## License
+
+This repo is public, but public visibility does not create a reuse license. No `LICENSE` has been chosen yet; add MIT/Apache-2.0/another license when you decide. Until then, the owner’s rights are respected and no general reuse/modify/distribute license is implied.
